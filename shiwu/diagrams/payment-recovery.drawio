@@ -1,0 +1,82 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" compressed="false">
+  <diagram id="payment-recovery" name="支付已落库，消息尚未发出时进程退出">
+    <mxGraphModel grid="1" gridSize="10" page="1" pageScale="1" pageWidth="1200" pageHeight="660" background="#FFFFFF">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="s1" parent="1" vertex="1" value="" style="rounded=1;arcSize=12;fillColor=#007F73;strokeColor=none;strokeWidth=1;">
+          <mxGeometry x="40" y="32" width="8" height="21" as="geometry" />
+        </mxCell>
+        <mxCell id="s2" parent="1" vertex="1" value="拾物   /   SYSTEM DESIGN" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Microsoft YaHei;fontSize=17;fontColor=#007F73;fontStyle=1;strokeColor=none;fillColor=none;">
+          <mxGeometry x="62" y="31.15" width="257" height="23.799999999999997" as="geometry" />
+        </mxCell>
+        <mxCell id="s3" parent="1" vertex="1" value="03 / 06" style="text;html=0;align=right;verticalAlign=middle;spacing=0;fontFamily=Microsoft YaHei;fontSize=17;fontColor=#536D7A;fontStyle=1;strokeColor=none;fillColor=none;">
+          <mxGeometry x="1072" y="31.15" width="86" height="23.799999999999997" as="geometry" />
+        </mxCell>
+        <mxCell id="s4" parent="1" vertex="1" value="支付已落库，消息尚未发出时进程退出" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Microsoft YaHei;fontSize=34;fontColor=#162D38;fontStyle=1;strokeColor=none;fillColor=none;">
+          <mxGeometry x="40" y="67.3" width="590" height="47.599999999999994" as="geometry" />
+        </mxCell>
+        <mxCell id="s5" parent="1" vertex="1" value="支付服务保存待投递事件。交易服务按事件编号记录处理结果，重复消息沿用已有结论。" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Microsoft YaHei;fontSize=20;fontColor=#536D7A;fontStyle=0;strokeColor=none;fillColor=none;">
+          <mxGeometry x="40" y="122.0" width="792" height="28.0" as="geometry" />
+        </mxCell>
+        <mxCell id="s6" parent="1" vertex="1" value="" style="rounded=0;arcSize=12;fillColor=#D5E1E6;strokeColor=none;strokeWidth=1;">
+          <mxGeometry x="40" y="166" width="1120" height="1" as="geometry" />
+        </mxCell>
+        <mxCell id="channel" parent="1" vertex="1" value="&lt;b style=&quot;font-size:24px;color:#536D7A&quot;&gt;模拟渠道&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:19px;color:#162D38&quot;&gt;完成扣款 · 返回签名结果&lt;/span&gt;" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=3;fontFamily=Microsoft YaHei;fontSize=20;fillColor=#F3F7F9;strokeColor=#CADAE1;strokeWidth=1.6;">
+          <mxGeometry x="40" y="220" width="296" height="108" as="geometry" />
+        </mxCell>
+        <mxCell id="pay" parent="1" vertex="1" value="&lt;b style=&quot;font-size:24px;color:#2458A6&quot;&gt;支付侧本地事务&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:19px;color:#162D38&quot;&gt;记录成功状态与待投递事件&lt;/span&gt;" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=3;fontFamily=Microsoft YaHei;fontSize=20;fillColor=#EDF4FD;strokeColor=#B0C9ED;strokeWidth=1.6;">
+          <mxGeometry x="414" y="220" width="372" height="108" as="geometry" />
+        </mxCell>
+        <mxCell id="broker" parent="1" vertex="1" value="&lt;b style=&quot;font-size:24px;color:#536D7A&quot;&gt;RocketMQ&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:19px;color:#162D38&quot;&gt;按原事件编号投递&lt;/span&gt;" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=3;fontFamily=Microsoft YaHei;fontSize=20;fillColor=#F3F7F9;strokeColor=#CADAE1;strokeWidth=1.6;">
+          <mxGeometry x="864" y="220" width="296" height="108" as="geometry" />
+        </mxCell>
+        <mxCell id="tx" parent="1" vertex="1" value="&lt;b style=&quot;font-size:24px;color:#007F73&quot;&gt;交易侧本地事务&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:19px;color:#162D38&quot;&gt;更新订单 · 写入处理回执&lt;/span&gt;" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=3;fontFamily=Microsoft YaHei;fontSize=20;fillColor=#EAF7F4;strokeColor=#99D3C8;strokeWidth=1.6;">
+          <mxGeometry x="864" y="440" width="296" height="108" as="geometry" />
+        </mxCell>
+        <mxCell id="ack" parent="1" vertex="1" value="&lt;b style=&quot;font-size:24px;color:#007F73&quot;&gt;回传业务结果&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:19px;color:#162D38&quot;&gt;确认已应用，或发起补偿退款&lt;/span&gt;" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=3;fontFamily=Microsoft YaHei;fontSize=20;fillColor=#EAF7F4;strokeColor=#99D3C8;strokeWidth=1.6;">
+          <mxGeometry x="414" y="440" width="372" height="108" as="geometry" />
+        </mxCell>
+        <mxCell id="done" parent="1" vertex="1" value="&lt;b style=&quot;font-size:24px;color:#007F73&quot;&gt;支付侧确认&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:19px;color:#162D38&quot;&gt;保存最终处理结果&lt;/span&gt;" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=3;fontFamily=Microsoft YaHei;fontSize=20;fillColor=#EAF7F4;strokeColor=#99D3C8;strokeWidth=1.6;">
+          <mxGeometry x="40" y="440" width="296" height="108" as="geometry" />
+        </mxCell>
+        <mxCell id="s7" parent="1" edge="1" source="channel" target="pay" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#2458A6;strokeWidth=2.4;endArrow=block;endFill=1;dashed=0;exitX=1;exitY=0.5;entryX=0;entryY=0.5;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="s8" parent="1" edge="1" source="pay" target="broker" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#2458A6;strokeWidth=2.4;endArrow=block;endFill=1;dashed=0;exitX=1;exitY=0.5;entryX=0;entryY=0.5;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="s9" parent="1" edge="1" source="broker" target="tx" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#007F73;strokeWidth=2.4;endArrow=block;endFill=1;dashed=0;exitX=0.5;exitY=1;entryX=0.5;entryY=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="s10" parent="1" edge="1" source="tx" target="ack" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#007F73;strokeWidth=2.4;endArrow=block;endFill=1;dashed=0;exitX=0;exitY=0.5;entryX=1;entryY=0.5;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="s11" parent="1" edge="1" source="ack" target="done" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#007F73;strokeWidth=2.4;endArrow=block;endFill=1;dashed=0;exitX=0;exitY=0.5;entryX=1;entryY=0.5;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fail" parent="1" vertex="1" value="&lt;b style=&quot;font-size:24px;color:#A55D09&quot;&gt;重启后重新扫描待发事件&lt;/b&gt;" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=3;fontFamily=Microsoft YaHei;fontSize=20;fillColor=#FFF6E7;strokeColor=#E9BD7C;strokeWidth=1.6;">
+          <mxGeometry x="410" y="350" width="380" height="66" as="geometry" />
+        </mxCell>
+        <mxCell id="s12" parent="1" edge="1" source="pay" target="fail" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#BC7017;strokeWidth=2.4;endArrow=block;endFill=1;dashed=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="s13" parent="1" edge="1" source="fail" target="broker" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#BC7017;strokeWidth=2.4;endArrow=block;endFill=1;dashed=1;exitX=1;exitY=0.5;entryX=0;entryY=0.75;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="829" y="383" />
+              <mxPoint x="829" y="301" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="s14" parent="1" vertex="1" value="" style="rounded=0;arcSize=12;fillColor=#D5E1E6;strokeColor=none;strokeWidth=1;">
+          <mxGeometry x="40" y="594" width="1120" height="1" as="geometry" />
+        </mxCell>
+        <mxCell id="s15" parent="1" vertex="1" value="故障点设在支付事务提交后、首次发送前。对账同时检查渠道扣款次数、事件状态、订单与交易回执。" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Microsoft YaHei;fontSize=18;fontColor=#536D7A;fontStyle=0;strokeColor=none;fillColor=none;">
+          <mxGeometry x="40" y="614.1" width="822" height="25.2" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

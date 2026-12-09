@@ -1,0 +1,100 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" compressed="false">
+  <diagram id="retrieval" name="本地商品搜索有两条候选路径">
+    <mxGraphModel grid="1" gridSize="10" page="1" pageScale="1" pageWidth="1200" pageHeight="738" background="#FFFFFF">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="s1" parent="1" vertex="1" value="" style="rounded=1;arcSize=12;fillColor=#007F73;strokeColor=none;strokeWidth=1;">
+          <mxGeometry x="40" y="32" width="8" height="21" as="geometry" />
+        </mxCell>
+        <mxCell id="s2" parent="1" vertex="1" value="拾物   /   SYSTEM DESIGN" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Microsoft YaHei;fontSize=17;fontColor=#007F73;fontStyle=1;strokeColor=none;fillColor=none;">
+          <mxGeometry x="62" y="31.15" width="257" height="23.799999999999997" as="geometry" />
+        </mxCell>
+        <mxCell id="s3" parent="1" vertex="1" value="05 / 06" style="text;html=0;align=right;verticalAlign=middle;spacing=0;fontFamily=Microsoft YaHei;fontSize=17;fontColor=#536D7A;fontStyle=1;strokeColor=none;fillColor=none;">
+          <mxGeometry x="1072" y="31.15" width="86" height="23.799999999999997" as="geometry" />
+        </mxCell>
+        <mxCell id="s4" parent="1" vertex="1" value="本地商品搜索有两条候选路径" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Microsoft YaHei;fontSize=34;fontColor=#162D38;fontStyle=1;strokeColor=none;fillColor=none;">
+          <mxGeometry x="40" y="67.3" width="454" height="47.599999999999994" as="geometry" />
+        </mxCell>
+        <mxCell id="s5" parent="1" vertex="1" value="快速检索按条件选择入口。结构化目录筛选和双路检索分别形成候选集，共用后续精排。" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Microsoft YaHei;fontSize=20;fontColor=#536D7A;fontStyle=0;strokeColor=none;fillColor=none;">
+          <mxGeometry x="40" y="122.0" width="792" height="28.0" as="geometry" />
+        </mxCell>
+        <mxCell id="s6" parent="1" vertex="1" value="" style="rounded=0;arcSize=12;fillColor=#D5E1E6;strokeColor=none;strokeWidth=1;">
+          <mxGeometry x="40" y="166" width="1120" height="1" as="geometry" />
+        </mxCell>
+        <mxCell id="in" parent="1" vertex="1" value="&lt;b style=&quot;font-size:24px;color:#536D7A&quot;&gt;购物需求&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:19px;color:#162D38&quot;&gt;提取明确约束&lt;/span&gt;" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=3;fontFamily=Microsoft YaHei;fontSize=20;fillColor=#F3F7F9;strokeColor=#CADAE1;strokeWidth=1.6;">
+          <mxGeometry x="40" y="315" width="206" height="98" as="geometry" />
+        </mxCell>
+        <mxCell id="scope" parent="1" vertex="1" value="&lt;b style=&quot;font-size:24px;color:#2458A6&quot;&gt;目录条件筛选&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:19px;color:#162D38&quot;&gt;品牌、品类、价格等 · 至多 160 件&lt;/span&gt;" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=3;fontFamily=Microsoft YaHei;fontSize=20;fillColor=#EDF4FD;strokeColor=#B0C9ED;strokeWidth=1.6;">
+          <mxGeometry x="354" y="204" width="344" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="dual" parent="1" vertex="1" value="&lt;b style=&quot;font-size:24px;color:#2458A6&quot;&gt;双路召回与 RRF&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:19px;color:#162D38&quot;&gt;BM25 倒排索引 · DPR 向量&lt;/span&gt;" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=3;fontFamily=Microsoft YaHei;fontSize=20;fillColor=#EDF4FD;strokeColor=#B0C9ED;strokeWidth=1.6;">
+          <mxGeometry x="354" y="424" width="344" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="cand" parent="1" vertex="1" value="&lt;b style=&quot;font-size:24px;color:#007F73&quot;&gt;批量读取商品资料&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:19px;color:#162D38&quot;&gt;约束核验 · 去重 · 筛选&lt;/span&gt;" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=3;fontFamily=Microsoft YaHei;fontSize=20;fillColor=#EAF7F4;strokeColor=#99D3C8;strokeWidth=1.6;">
+          <mxGeometry x="805" y="315" width="355" height="98" as="geometry" />
+        </mxCell>
+        <mxCell id="rank" parent="1" vertex="1" value="&lt;b style=&quot;font-size:24px;color:#007F73&quot;&gt;交叉编码器精排&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:19px;color:#162D38&quot;&gt;最多 100 件参与打分&lt;/span&gt;" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=3;fontFamily=Microsoft YaHei;fontSize=20;fillColor=#EAF7F4;strokeColor=#99D3C8;strokeWidth=1.6;">
+          <mxGeometry x="805" y="542" width="355" height="95" as="geometry" />
+        </mxCell>
+        <mxCell id="result" parent="1" vertex="1" value="&lt;b style=&quot;font-size:24px;color:#007F73&quot;&gt;返回可展示商品&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:19px;color:#162D38&quot;&gt;最多 10 件 · 前端渲染卡片&lt;/span&gt;" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=3;fontFamily=Microsoft YaHei;fontSize=20;fillColor=#EAF7F4;strokeColor=#99D3C8;strokeWidth=1.6;">
+          <mxGeometry x="354" y="542" width="344" height="95" as="geometry" />
+        </mxCell>
+        <mxCell id="s7" parent="1" edge="1" source="in" target="scope" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#2458A6;strokeWidth=2.4;endArrow=block;endFill=1;dashed=0;exitX=1;exitY=0.25;entryX=0;entryY=0.5;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="296" y="339.5" />
+              <mxPoint x="296" y="254" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="s8" parent="1" edge="1" source="in" target="dual" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#2458A6;strokeWidth=2.4;endArrow=block;endFill=1;dashed=0;exitX=1;exitY=0.75;entryX=0;entryY=0.5;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="296" y="388.5" />
+              <mxPoint x="296" y="474" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="s9" parent="1" edge="1" source="scope" target="cand" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#007F73;strokeWidth=2.4;endArrow=block;endFill=1;dashed=0;exitX=1;exitY=0.5;entryX=0;entryY=0.25;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="750" y="254" />
+              <mxPoint x="750" y="339.5" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="s10" parent="1" edge="1" source="dual" target="cand" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#007F73;strokeWidth=2.4;endArrow=block;endFill=1;dashed=0;exitX=1;exitY=0.5;entryX=0;entryY=0.75;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="750" y="474" />
+              <mxPoint x="750" y="388.5" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="s11" parent="1" edge="1" source="cand" target="rank" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#007F73;strokeWidth=2.4;endArrow=block;endFill=1;dashed=0;exitX=0.5;exitY=1;entryX=0.5;entryY=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="s12" parent="1" edge="1" source="rank" target="result" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#007F73;strokeWidth=2.4;endArrow=block;endFill=1;dashed=0;exitX=0;exitY=0.5;entryX=1;entryY=0.5;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="s13" parent="1" vertex="1" value="可用目录条件" style="text;html=0;align=center;verticalAlign=middle;spacing=0;fontFamily=Microsoft YaHei;fontSize=18;fontColor=#2458A6;fontStyle=1;strokeColor=none;fillColor=none;">
+          <mxGeometry x="100.0" y="222.1" width="120" height="25.2" as="geometry" />
+        </mxCell>
+        <mxCell id="s14" parent="1" vertex="1" value="其他搜索" style="text;html=0;align=center;verticalAlign=middle;spacing=0;fontFamily=Microsoft YaHei;fontSize=18;fontColor=#2458A6;fontStyle=1;strokeColor=none;fillColor=none;">
+          <mxGeometry x="118.0" y="468.1" width="84" height="25.2" as="geometry" />
+        </mxCell>
+        <mxCell id="s15" parent="1" vertex="1" value="按预算决定核价时机" style="text;html=0;align=center;verticalAlign=middle;spacing=0;fontFamily=Microsoft YaHei;fontSize=18;fontColor=#007F73;fontStyle=1;strokeColor=none;fillColor=none;">
+          <mxGeometry x="785.0" y="462.1" width="174" height="25.2" as="geometry" />
+        </mxCell>
+        <mxCell id="s16" parent="1" vertex="1" value="" style="rounded=0;arcSize=12;fillColor=#D5E1E6;strokeColor=none;strokeWidth=1;">
+          <mxGeometry x="40" y="672" width="1120" height="1" as="geometry" />
+        </mxCell>
+        <mxCell id="s17" parent="1" vertex="1" value="有预算时先查报价再精排。无预算时对精排后的候选查报价。范围内双路召回属于另一项隔离实验。" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Microsoft YaHei;fontSize=18;fontColor=#536D7A;fontStyle=0;strokeColor=none;fillColor=none;">
+          <mxGeometry x="40" y="692.1" width="804" height="25.2" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

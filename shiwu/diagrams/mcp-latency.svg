@@ -1,0 +1,68 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" width="1200" height="680" font-family="Segoe UI,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" role="img" aria-labelledby="title desc">
+  <title id="title">接入 MCP 后，四个 Java 读接口多花了多久？</title>
+  <desc id="desc">每项对照 20 对，交替直连与 MCP。按相同口径核对结果，报价忽略采集时间戳。</desc>
+  <defs>
+    <marker id="tip0" markerWidth="8" markerHeight="8" refX="7.5" refY="4" orient="auto" viewBox="0 0 8 8">
+      <path d="M 0 0 L 8 4 L 0 8 L 1.7 4 Z" fill="#007F73" />
+    </marker>
+    <marker id="tip1" markerWidth="8" markerHeight="8" refX="7.5" refY="4" orient="auto" viewBox="0 0 8 8">
+      <path d="M 0 0 L 8 4 L 0 8 L 1.7 4 Z" fill="#2458A6" />
+    </marker>
+    <marker id="tip2" markerWidth="8" markerHeight="8" refX="7.5" refY="4" orient="auto" viewBox="0 0 8 8">
+      <path d="M 0 0 L 8 4 L 0 8 L 1.7 4 Z" fill="#BC7017" />
+    </marker>
+    <marker id="tip3" markerWidth="8" markerHeight="8" refX="7.5" refY="4" orient="auto" viewBox="0 0 8 8">
+      <path d="M 0 0 L 8 4 L 0 8 L 1.7 4 Z" fill="#536D7A" />
+    </marker>
+  </defs>
+  <rect width="1200" height="680" fill="#FFFFFF" />
+  <rect x="40" y="32" width="8" height="21" fill="#007F73" stroke="none" stroke-width="1" rx="3" />
+  <text x="62" y="49" fill="#007F73" font-size="17" font-weight="700" text-anchor="start">拾物   /   MEASUREMENTS</text>
+  <text x="1158" y="49" fill="#536D7A" font-size="17" font-weight="700" text-anchor="end">04 / 04</text>
+  <text x="40" y="103" fill="#162D38" font-size="34" font-weight="700" text-anchor="start">接入 MCP 后，四个 Java 读接口多花了多久？</text>
+  <text x="40" y="143" fill="#536D7A" font-size="20" font-weight="400" text-anchor="start">每项对照 20 对，交替直连与 MCP。按相同口径核对结果，报价忽略采集时间戳。</text>
+  <rect x="40" y="166" width="1120" height="1" fill="#D5E1E6" stroke="none" stroke-width="1" rx="0" />
+  <g fill="none" />
+  <rect x="43" y="199" width="14" height="14" fill="#2458A6" stroke="none" stroke-width="1" rx="3" />
+  <text x="66" y="213" fill="#162D38" font-size="18" font-weight="400" text-anchor="start">HTTP 直连</text>
+  <rect x="232" y="199" width="14" height="14" fill="#007F73" stroke="none" stroke-width="1" rx="3" />
+  <text x="255" y="213" fill="#162D38" font-size="18" font-weight="400" text-anchor="start">MCP</text>
+  <text x="320" y="253" fill="#536D7A" font-size="16" font-weight="400" text-anchor="middle">0</text>
+  <line x1="320" y1="263" x2="320" y2="589" stroke="#D5E1E6" stroke-width="1" stroke-dasharray="none" />
+  <text x="430" y="253" fill="#536D7A" font-size="16" font-weight="400" text-anchor="middle">10</text>
+  <line x1="430" y1="263" x2="430" y2="589" stroke="#D5E1E6" stroke-width="1" stroke-dasharray="none" />
+  <text x="540" y="253" fill="#536D7A" font-size="16" font-weight="400" text-anchor="middle">20</text>
+  <line x1="540" y1="263" x2="540" y2="589" stroke="#D5E1E6" stroke-width="1" stroke-dasharray="none" />
+  <text x="650" y="253" fill="#536D7A" font-size="16" font-weight="400" text-anchor="middle">30</text>
+  <line x1="650" y1="263" x2="650" y2="589" stroke="#D5E1E6" stroke-width="1" stroke-dasharray="none" />
+  <text x="760" y="253" fill="#536D7A" font-size="16" font-weight="400" text-anchor="middle">40</text>
+  <line x1="760" y1="263" x2="760" y2="589" stroke="#D5E1E6" stroke-width="1" stroke-dasharray="none" />
+  <text x="870" y="253" fill="#536D7A" font-size="16" font-weight="400" text-anchor="middle">50</text>
+  <line x1="870" y1="263" x2="870" y2="589" stroke="#D5E1E6" stroke-width="1" stroke-dasharray="none" />
+  <text x="980" y="253" fill="#536D7A" font-size="16" font-weight="400" text-anchor="middle">60</text>
+  <line x1="980" y1="263" x2="980" y2="589" stroke="#D5E1E6" stroke-width="1" stroke-dasharray="none" />
+  <text x="1109" y="253" fill="#536D7A" font-size="17" font-weight="700" text-anchor="end">P95 · 毫秒</text>
+  <text x="42" y="307" fill="#162D38" font-size="21" font-weight="700" text-anchor="start">目录筛选</text>
+  <rect x="320" y="274" width="417.1" height="17" fill="#2458A6" stroke="none" stroke-width="1" rx="3" />
+  <text x="752.12" y="289" fill="#2458A6" font-size="18" font-weight="700" text-anchor="start">37.920</text>
+  <rect x="320" y="305" width="602.1" height="17" fill="#007F73" stroke="none" stroke-width="1" rx="3" />
+  <text x="937.085" y="320" fill="#007F73" font-size="18" font-weight="700" text-anchor="start">54.735</text>
+  <text x="42" y="389" fill="#162D38" font-size="21" font-weight="700" text-anchor="start">批量资料 · 10 件</text>
+  <rect x="320" y="356" width="452.5" height="17" fill="#2458A6" stroke="none" stroke-width="1" rx="3" />
+  <text x="787.518" y="371" fill="#2458A6" font-size="18" font-weight="700" text-anchor="start">41.138</text>
+  <rect x="320" y="387" width="598.9" height="17" fill="#007F73" stroke="none" stroke-width="1" rx="3" />
+  <text x="933.862" y="402" fill="#007F73" font-size="18" font-weight="700" text-anchor="start">54.442</text>
+  <text x="42" y="471" fill="#162D38" font-size="21" font-weight="700" text-anchor="start">批量报价 · 10 件</text>
+  <rect x="320" y="438" width="268.7" height="17" fill="#2458A6" stroke="none" stroke-width="1" rx="3" />
+  <text x="603.7080000000001" y="453" fill="#2458A6" font-size="18" font-weight="700" text-anchor="start">24.428</text>
+  <rect x="320" y="469" width="357.9" height="17" fill="#007F73" stroke="none" stroke-width="1" rx="3" />
+  <text x="692.9069999999999" y="484" fill="#007F73" font-size="18" font-weight="700" text-anchor="start">32.537</text>
+  <text x="42" y="553" fill="#162D38" font-size="21" font-weight="700" text-anchor="start">购买视图 · 1 件</text>
+  <rect x="320" y="520" width="262.4" height="17" fill="#2458A6" stroke="none" stroke-width="1" rx="3" />
+  <text x="597.438" y="535" fill="#2458A6" font-size="18" font-weight="700" text-anchor="start">23.858</text>
+  <rect x="320" y="551" width="380.5" height="17" fill="#007F73" stroke="none" stroke-width="1" rx="3" />
+  <text x="715.49" y="566" fill="#007F73" font-size="18" font-weight="700" text-anchor="start">34.590</text>
+  <rect x="40" y="614" width="1120" height="1" fill="#D5E1E6" stroke="none" stroke-width="1" rx="0" />
+  <text x="40" y="653" fill="#536D7A" font-size="18" font-weight="400" text-anchor="start">接口计时不含模型推理。整轮另测同一问题 20 对，直连与 MCP 的 P95 分别为 4.043 秒和 4.132 秒。</text>
+</svg>

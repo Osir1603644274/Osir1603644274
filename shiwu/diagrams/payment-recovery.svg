@@ -1,0 +1,57 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 660" width="1200" height="660" font-family="Segoe UI,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" role="img" aria-labelledby="title desc">
+  <title id="title">支付已落库，消息尚未发出时进程退出</title>
+  <desc id="desc">支付服务保存待投递事件。交易服务按事件编号记录处理结果，重复消息沿用已有结论。</desc>
+  <defs>
+    <marker id="tip0" markerWidth="8" markerHeight="8" refX="7.5" refY="4" orient="auto" viewBox="0 0 8 8">
+      <path d="M 0 0 L 8 4 L 0 8 L 1.7 4 Z" fill="#007F73" />
+    </marker>
+    <marker id="tip1" markerWidth="8" markerHeight="8" refX="7.5" refY="4" orient="auto" viewBox="0 0 8 8">
+      <path d="M 0 0 L 8 4 L 0 8 L 1.7 4 Z" fill="#2458A6" />
+    </marker>
+    <marker id="tip2" markerWidth="8" markerHeight="8" refX="7.5" refY="4" orient="auto" viewBox="0 0 8 8">
+      <path d="M 0 0 L 8 4 L 0 8 L 1.7 4 Z" fill="#BC7017" />
+    </marker>
+    <marker id="tip3" markerWidth="8" markerHeight="8" refX="7.5" refY="4" orient="auto" viewBox="0 0 8 8">
+      <path d="M 0 0 L 8 4 L 0 8 L 1.7 4 Z" fill="#536D7A" />
+    </marker>
+  </defs>
+  <rect width="1200" height="660" fill="#FFFFFF" />
+  <rect x="40" y="32" width="8" height="21" fill="#007F73" stroke="none" stroke-width="1" rx="3" />
+  <text x="62" y="49" fill="#007F73" font-size="17" font-weight="700" text-anchor="start">拾物   /   SYSTEM DESIGN</text>
+  <text x="1158" y="49" fill="#536D7A" font-size="17" font-weight="700" text-anchor="end">03 / 06</text>
+  <text x="40" y="103" fill="#162D38" font-size="34" font-weight="700" text-anchor="start">支付已落库，消息尚未发出时进程退出</text>
+  <text x="40" y="143" fill="#536D7A" font-size="20" font-weight="400" text-anchor="start">支付服务保存待投递事件。交易服务按事件编号记录处理结果，重复消息沿用已有结论。</text>
+  <rect x="40" y="166" width="1120" height="1" fill="#D5E1E6" stroke="none" stroke-width="1" rx="0" />
+  <g fill="none">
+    <polyline points="336,274.0 414,274.0" stroke="#2458A6" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#tip1)" stroke-dasharray="none" />
+    <polyline points="786,274.0 864,274.0" stroke="#2458A6" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#tip1)" stroke-dasharray="none" />
+    <polyline points="1012.0,328 1012.0,440" stroke="#007F73" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#tip0)" stroke-dasharray="none" />
+    <polyline points="864,494.0 786,494.0" stroke="#007F73" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#tip0)" stroke-dasharray="none" />
+    <polyline points="414,494.0 336,494.0" stroke="#007F73" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#tip0)" stroke-dasharray="none" />
+    <polyline points="600.0,328 600.0,350" stroke="#BC7017" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#tip2)" stroke-dasharray="7 5" />
+    <polyline points="790,383.0 829,383 829,301 864,301.0" stroke="#BC7017" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#tip2)" stroke-dasharray="7 5" />
+  </g>
+  <rect x="40" y="220" width="296" height="108" rx="12" fill="#F3F7F9" stroke="#CADAE1" stroke-width="1.6" />
+  <text x="188.0" y="267.0" fill="#536D7A" font-size="24" font-weight="700" text-anchor="middle">模拟渠道</text>
+  <text x="188.0" y="298.0" fill="#162D38" font-size="19" font-weight="400" text-anchor="middle">完成扣款 · 返回签名结果</text>
+  <rect x="414" y="220" width="372" height="108" rx="12" fill="#EDF4FD" stroke="#B0C9ED" stroke-width="1.6" />
+  <text x="600.0" y="267.0" fill="#2458A6" font-size="24" font-weight="700" text-anchor="middle">支付侧本地事务</text>
+  <text x="600.0" y="298.0" fill="#162D38" font-size="19" font-weight="400" text-anchor="middle">记录成功状态与待投递事件</text>
+  <rect x="864" y="220" width="296" height="108" rx="12" fill="#F3F7F9" stroke="#CADAE1" stroke-width="1.6" />
+  <text x="1012.0" y="267.0" fill="#536D7A" font-size="24" font-weight="700" text-anchor="middle">RocketMQ</text>
+  <text x="1012.0" y="298.0" fill="#162D38" font-size="19" font-weight="400" text-anchor="middle">按原事件编号投递</text>
+  <rect x="864" y="440" width="296" height="108" rx="12" fill="#EAF7F4" stroke="#99D3C8" stroke-width="1.6" />
+  <text x="1012.0" y="487.0" fill="#007F73" font-size="24" font-weight="700" text-anchor="middle">交易侧本地事务</text>
+  <text x="1012.0" y="518.0" fill="#162D38" font-size="19" font-weight="400" text-anchor="middle">更新订单 · 写入处理回执</text>
+  <rect x="414" y="440" width="372" height="108" rx="12" fill="#EAF7F4" stroke="#99D3C8" stroke-width="1.6" />
+  <text x="600.0" y="487.0" fill="#007F73" font-size="24" font-weight="700" text-anchor="middle">回传业务结果</text>
+  <text x="600.0" y="518.0" fill="#162D38" font-size="19" font-weight="400" text-anchor="middle">确认已应用，或发起补偿退款</text>
+  <rect x="40" y="440" width="296" height="108" rx="12" fill="#EAF7F4" stroke="#99D3C8" stroke-width="1.6" />
+  <text x="188.0" y="487.0" fill="#007F73" font-size="24" font-weight="700" text-anchor="middle">支付侧确认</text>
+  <text x="188.0" y="518.0" fill="#162D38" font-size="19" font-weight="400" text-anchor="middle">保存最终处理结果</text>
+  <rect x="410" y="350" width="380" height="66" rx="12" fill="#FFF6E7" stroke="#E9BD7C" stroke-width="1.6" />
+  <text x="600.0" y="391.0" fill="#A55D09" font-size="24" font-weight="700" text-anchor="middle">重启后重新扫描待发事件</text>
+  <rect x="40" y="594" width="1120" height="1" fill="#D5E1E6" stroke="none" stroke-width="1" rx="0" />
+  <text x="40" y="633" fill="#536D7A" font-size="18" font-weight="400" text-anchor="start">故障点设在支付事务提交后、首次发送前。对账同时检查渠道扣款次数、事件状态、订单与交易回执。</text>
+</svg>

@@ -1,0 +1,62 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 710" width="1200" height="710" font-family="Segoe UI,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" role="img" aria-labelledby="title desc">
+  <title id="title">本轮条件、长期偏好和订单事实分开保存</title>
+  <desc id="desc">“第三款”依赖展示顺序，“以后优先大屏”需要长期偏好，“上次买的”需要核对本人订单。</desc>
+  <defs>
+    <marker id="tip0" markerWidth="8" markerHeight="8" refX="7.5" refY="4" orient="auto" viewBox="0 0 8 8">
+      <path d="M 0 0 L 8 4 L 0 8 L 1.7 4 Z" fill="#007F73" />
+    </marker>
+    <marker id="tip1" markerWidth="8" markerHeight="8" refX="7.5" refY="4" orient="auto" viewBox="0 0 8 8">
+      <path d="M 0 0 L 8 4 L 0 8 L 1.7 4 Z" fill="#2458A6" />
+    </marker>
+    <marker id="tip2" markerWidth="8" markerHeight="8" refX="7.5" refY="4" orient="auto" viewBox="0 0 8 8">
+      <path d="M 0 0 L 8 4 L 0 8 L 1.7 4 Z" fill="#BC7017" />
+    </marker>
+    <marker id="tip3" markerWidth="8" markerHeight="8" refX="7.5" refY="4" orient="auto" viewBox="0 0 8 8">
+      <path d="M 0 0 L 8 4 L 0 8 L 1.7 4 Z" fill="#536D7A" />
+    </marker>
+  </defs>
+  <rect width="1200" height="710" fill="#FFFFFF" />
+  <rect x="40" y="32" width="8" height="21" fill="#007F73" stroke="none" stroke-width="1" rx="3" />
+  <text x="62" y="49" fill="#007F73" font-size="17" font-weight="700" text-anchor="start">拾物   /   SYSTEM DESIGN</text>
+  <text x="1158" y="49" fill="#536D7A" font-size="17" font-weight="700" text-anchor="end">06 / 06</text>
+  <text x="40" y="103" fill="#162D38" font-size="34" font-weight="700" text-anchor="start">本轮条件、长期偏好和订单事实分开保存</text>
+  <text x="40" y="143" fill="#536D7A" font-size="20" font-weight="400" text-anchor="start">“第三款”依赖展示顺序，“以后优先大屏”需要长期偏好，“上次买的”需要核对本人订单。</text>
+  <rect x="40" y="166" width="1120" height="1" fill="#D5E1E6" stroke="none" stroke-width="1" rx="0" />
+  <g fill="none">
+    <polyline points="205.0,326 205,366 517.5,366 517.5,420" stroke="#2458A6" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#tip1)" stroke-dasharray="none" />
+    <polyline points="600.0,326 600.0,420" stroke="#007F73" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#tip0)" stroke-dasharray="none" />
+    <polyline points="995.0,326 995,366 682.5,366 682.5,420" stroke="#536D7A" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#tip3)" stroke-dasharray="none" />
+    <polyline points="435,477.5 370,477.5" stroke="#2458A6" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#tip1)" stroke-dasharray="none" />
+    <polyline points="122.5,420 122.5,326" stroke="#2458A6" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#tip1)" stroke-dasharray="7 5" />
+    <polyline points="765,477.5 830,477.5" stroke="#007F73" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#tip0)" stroke-dasharray="none" />
+    <polyline points="1160,477.5 1180,477.5 1180,187 600,187 600.0,211" stroke="#007F73" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#tip0)" stroke-dasharray="7 5" />
+  </g>
+  <rect x="40" y="211" width="330" height="115" rx="12" fill="#EDF4FD" stroke="#B0C9ED" stroke-width="1.6" />
+  <text x="205.0" y="246.5" fill="#2458A6" font-size="24" font-weight="700" text-anchor="middle">短期会话</text>
+  <text x="205.0" y="277.5" fill="#162D38" font-size="19" font-weight="400" text-anchor="middle">已确认的购物条件</text>
+  <text x="205.0" y="304.5" fill="#162D38" font-size="19" font-weight="400" text-anchor="middle">已展示商品 ID 与顺序</text>
+  <rect x="435" y="211" width="330" height="115" rx="12" fill="#EAF7F4" stroke="#99D3C8" stroke-width="1.6" />
+  <text x="600.0" y="246.5" fill="#007F73" font-size="24" font-weight="700" text-anchor="middle">账号偏好</text>
+  <text x="600.0" y="277.5" fill="#162D38" font-size="19" font-weight="400" text-anchor="middle">按账号、对象与品类保存</text>
+  <text x="600.0" y="304.5" fill="#162D38" font-size="19" font-weight="400" text-anchor="middle">临时需求只覆盖本次选择</text>
+  <rect x="830" y="211" width="330" height="115" rx="12" fill="#F3F7F9" stroke="#CADAE1" stroke-width="1.6" />
+  <text x="995.0" y="246.5" fill="#536D7A" font-size="24" font-weight="700" text-anchor="middle">历史订单</text>
+  <text x="995.0" y="277.5" fill="#162D38" font-size="19" font-weight="400" text-anchor="middle">登录后按需查询本人记录</text>
+  <text x="995.0" y="304.5" fill="#162D38" font-size="19" font-weight="400" text-anchor="middle">以交易事实匹配历史商品</text>
+  <rect x="435" y="420" width="330" height="115" rx="12" fill="#F0F5F6" stroke="#B9CFD8" stroke-width="1.6" />
+  <text x="600.0" y="455.5" fill="#162D38" font-size="24" font-weight="700" text-anchor="middle">本轮导购</text>
+  <text x="600.0" y="486.5" fill="#162D38" font-size="19" font-weight="400" text-anchor="middle">按需读取和核对来源</text>
+  <text x="600.0" y="513.5" fill="#162D38" font-size="19" font-weight="400" text-anchor="middle">组织回答与商品卡片</text>
+  <rect x="40" y="420" width="330" height="115" rx="12" fill="#EDF4FD" stroke="#B0C9ED" stroke-width="1.6" />
+  <text x="205.0" y="455.5" fill="#2458A6" font-size="24" font-weight="700" text-anchor="middle">提交会话状态</text>
+  <text x="205.0" y="486.5" fill="#162D38" font-size="19" font-weight="400" text-anchor="middle">写回本轮条件与展示结果</text>
+  <text x="205.0" y="513.5" fill="#162D38" font-size="19" font-weight="400" text-anchor="middle">下轮按顺序解析指代</text>
+  <rect x="830" y="420" width="330" height="115" rx="12" fill="#EAF7F4" stroke="#99D3C8" stroke-width="1.6" />
+  <text x="995.0" y="455.5" fill="#007F73" font-size="24" font-weight="700" text-anchor="middle">更新偏好</text>
+  <text x="995.0" y="486.5" fill="#162D38" font-size="19" font-weight="400" text-anchor="middle">明确长期意愿并符合词表</text>
+  <text x="995.0" y="513.5" fill="#162D38" font-size="19" font-weight="400" text-anchor="middle">允许用户更改或删除</text>
+  <text x="602" y="594" fill="#007F73" font-size="18" font-weight="700" text-anchor="middle">短期状态与长期偏好分别写回</text>
+  <rect x="40" y="644" width="1120" height="1" fill="#D5E1E6" stroke="none" stroke-width="1" rx="0" />
+  <text x="40" y="683" fill="#536D7A" font-size="18" font-weight="400" text-anchor="start">工具定义和 Skill 目录由运行配置提供。当前任务只读取有权使用的资料，订单查询不会自动产生新交易。</text>
+</svg>

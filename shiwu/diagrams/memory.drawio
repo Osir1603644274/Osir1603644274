@@ -1,0 +1,93 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" compressed="false">
+  <diagram id="memory" name="本轮条件、长期偏好和订单事实分开保存">
+    <mxGraphModel grid="1" gridSize="10" page="1" pageScale="1" pageWidth="1200" pageHeight="710" background="#FFFFFF">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="s1" parent="1" vertex="1" value="" style="rounded=1;arcSize=12;fillColor=#007F73;strokeColor=none;strokeWidth=1;">
+          <mxGeometry x="40" y="32" width="8" height="21" as="geometry" />
+        </mxCell>
+        <mxCell id="s2" parent="1" vertex="1" value="拾物   /   SYSTEM DESIGN" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Microsoft YaHei;fontSize=17;fontColor=#007F73;fontStyle=1;strokeColor=none;fillColor=none;">
+          <mxGeometry x="62" y="31.15" width="257" height="23.799999999999997" as="geometry" />
+        </mxCell>
+        <mxCell id="s3" parent="1" vertex="1" value="06 / 06" style="text;html=0;align=right;verticalAlign=middle;spacing=0;fontFamily=Microsoft YaHei;fontSize=17;fontColor=#536D7A;fontStyle=1;strokeColor=none;fillColor=none;">
+          <mxGeometry x="1072" y="31.15" width="86" height="23.799999999999997" as="geometry" />
+        </mxCell>
+        <mxCell id="s4" parent="1" vertex="1" value="本轮条件、长期偏好和订单事实分开保存" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Microsoft YaHei;fontSize=34;fontColor=#162D38;fontStyle=1;strokeColor=none;fillColor=none;">
+          <mxGeometry x="40" y="67.3" width="624" height="47.599999999999994" as="geometry" />
+        </mxCell>
+        <mxCell id="s5" parent="1" vertex="1" value="“第三款”依赖展示顺序，“以后优先大屏”需要长期偏好，“上次买的”需要核对本人订单。" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Microsoft YaHei;fontSize=20;fontColor=#536D7A;fontStyle=0;strokeColor=none;fillColor=none;">
+          <mxGeometry x="40" y="122.0" width="807" height="28.0" as="geometry" />
+        </mxCell>
+        <mxCell id="s6" parent="1" vertex="1" value="" style="rounded=0;arcSize=12;fillColor=#D5E1E6;strokeColor=none;strokeWidth=1;">
+          <mxGeometry x="40" y="166" width="1120" height="1" as="geometry" />
+        </mxCell>
+        <mxCell id="turn" parent="1" vertex="1" value="&lt;b style=&quot;font-size:24px;color:#2458A6&quot;&gt;短期会话&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:19px;color:#162D38&quot;&gt;已确认的购物条件&lt;br&gt;已展示商品 ID 与顺序&lt;/span&gt;" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=3;fontFamily=Microsoft YaHei;fontSize=20;fillColor=#EDF4FD;strokeColor=#B0C9ED;strokeWidth=1.6;">
+          <mxGeometry x="40" y="211" width="330" height="115" as="geometry" />
+        </mxCell>
+        <mxCell id="pref" parent="1" vertex="1" value="&lt;b style=&quot;font-size:24px;color:#007F73&quot;&gt;账号偏好&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:19px;color:#162D38&quot;&gt;按账号、对象与品类保存&lt;br&gt;临时需求只覆盖本次选择&lt;/span&gt;" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=3;fontFamily=Microsoft YaHei;fontSize=20;fillColor=#EAF7F4;strokeColor=#99D3C8;strokeWidth=1.6;">
+          <mxGeometry x="435" y="211" width="330" height="115" as="geometry" />
+        </mxCell>
+        <mxCell id="orders" parent="1" vertex="1" value="&lt;b style=&quot;font-size:24px;color:#536D7A&quot;&gt;历史订单&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:19px;color:#162D38&quot;&gt;登录后按需查询本人记录&lt;br&gt;以交易事实匹配历史商品&lt;/span&gt;" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=3;fontFamily=Microsoft YaHei;fontSize=20;fillColor=#F3F7F9;strokeColor=#CADAE1;strokeWidth=1.6;">
+          <mxGeometry x="830" y="211" width="330" height="115" as="geometry" />
+        </mxCell>
+        <mxCell id="query" parent="1" vertex="1" value="&lt;b style=&quot;font-size:24px;color:#162D38&quot;&gt;本轮导购&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:19px;color:#162D38&quot;&gt;按需读取和核对来源&lt;br&gt;组织回答与商品卡片&lt;/span&gt;" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=3;fontFamily=Microsoft YaHei;fontSize=20;fillColor=#F0F5F6;strokeColor=#B9CFD8;strokeWidth=1.6;">
+          <mxGeometry x="435" y="420" width="330" height="115" as="geometry" />
+        </mxCell>
+        <mxCell id="next" parent="1" vertex="1" value="&lt;b style=&quot;font-size:24px;color:#2458A6&quot;&gt;提交会话状态&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:19px;color:#162D38&quot;&gt;写回本轮条件与展示结果&lt;br&gt;下轮按顺序解析指代&lt;/span&gt;" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=3;fontFamily=Microsoft YaHei;fontSize=20;fillColor=#EDF4FD;strokeColor=#B0C9ED;strokeWidth=1.6;">
+          <mxGeometry x="40" y="420" width="330" height="115" as="geometry" />
+        </mxCell>
+        <mxCell id="update" parent="1" vertex="1" value="&lt;b style=&quot;font-size:24px;color:#007F73&quot;&gt;更新偏好&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:19px;color:#162D38&quot;&gt;明确长期意愿并符合词表&lt;br&gt;允许用户更改或删除&lt;/span&gt;" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=3;fontFamily=Microsoft YaHei;fontSize=20;fillColor=#EAF7F4;strokeColor=#99D3C8;strokeWidth=1.6;">
+          <mxGeometry x="830" y="420" width="330" height="115" as="geometry" />
+        </mxCell>
+        <mxCell id="s7" parent="1" edge="1" source="turn" target="query" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#2458A6;strokeWidth=2.4;endArrow=block;endFill=1;dashed=0;exitX=0.5;exitY=1;entryX=0.25;entryY=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="205" y="366" />
+              <mxPoint x="517.5" y="366" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="s8" parent="1" edge="1" source="pref" target="query" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#007F73;strokeWidth=2.4;endArrow=block;endFill=1;dashed=0;exitX=0.5;exitY=1;entryX=0.5;entryY=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="s9" parent="1" edge="1" source="orders" target="query" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#536D7A;strokeWidth=2.4;endArrow=block;endFill=1;dashed=0;exitX=0.5;exitY=1;entryX=0.75;entryY=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="995" y="366" />
+              <mxPoint x="682.5" y="366" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="s10" parent="1" edge="1" source="query" target="next" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#2458A6;strokeWidth=2.4;endArrow=block;endFill=1;dashed=0;exitX=0;exitY=0.5;entryX=1;entryY=0.5;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="s11" parent="1" edge="1" source="next" target="turn" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#2458A6;strokeWidth=2.4;endArrow=block;endFill=1;dashed=1;exitX=0.25;exitY=0;entryX=0.25;entryY=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="s12" parent="1" edge="1" source="query" target="update" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#007F73;strokeWidth=2.4;endArrow=block;endFill=1;dashed=0;exitX=1;exitY=0.5;entryX=0;entryY=0.5;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="s13" parent="1" edge="1" source="update" target="pref" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#007F73;strokeWidth=2.4;endArrow=block;endFill=1;dashed=1;exitX=1;exitY=0.5;entryX=0.5;entryY=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1180" y="477.5" />
+              <mxPoint x="1180" y="187" />
+              <mxPoint x="600" y="187" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="s14" parent="1" vertex="1" value="短期状态与长期偏好分别写回" style="text;html=0;align=center;verticalAlign=middle;spacing=0;fontFamily=Microsoft YaHei;fontSize=18;fontColor=#007F73;fontStyle=1;strokeColor=none;fillColor=none;">
+          <mxGeometry x="479.0" y="575.1" width="246" height="25.2" as="geometry" />
+        </mxCell>
+        <mxCell id="s15" parent="1" vertex="1" value="" style="rounded=0;arcSize=12;fillColor=#D5E1E6;strokeColor=none;strokeWidth=1;">
+          <mxGeometry x="40" y="644" width="1120" height="1" as="geometry" />
+        </mxCell>
+        <mxCell id="s16" parent="1" vertex="1" value="工具定义和 Skill 目录由运行配置提供。当前任务只读取有权使用的资料，订单查询不会自动产生新交易。" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Microsoft YaHei;fontSize=18;fontColor=#536D7A;fontStyle=0;strokeColor=none;fillColor=none;">
+          <mxGeometry x="40" y="664.1" width="883" height="25.2" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 590" width="1200" height="590" font-family="Segoe UI,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" role="img" aria-labelledby="title desc">
+  <title id="title">旧读请求恢复后，还会把旧值写回吗？</title>
+  <desc id="desc">每个版本执行两类受控竞态，每类 12 次。统计恢复后，后续请求在节点 A 读到旧值的次数。</desc>
+  <defs>
+    <marker id="tip0" markerWidth="8" markerHeight="8" refX="7.5" refY="4" orient="auto" viewBox="0 0 8 8">
+      <path d="M 0 0 L 8 4 L 0 8 L 1.7 4 Z" fill="#007F73" />
+    </marker>
+    <marker id="tip1" markerWidth="8" markerHeight="8" refX="7.5" refY="4" orient="auto" viewBox="0 0 8 8">
+      <path d="M 0 0 L 8 4 L 0 8 L 1.7 4 Z" fill="#2458A6" />
+    </marker>
+    <marker id="tip2" markerWidth="8" markerHeight="8" refX="7.5" refY="4" orient="auto" viewBox="0 0 8 8">
+      <path d="M 0 0 L 8 4 L 0 8 L 1.7 4 Z" fill="#BC7017" />
+    </marker>
+    <marker id="tip3" markerWidth="8" markerHeight="8" refX="7.5" refY="4" orient="auto" viewBox="0 0 8 8">
+      <path d="M 0 0 L 8 4 L 0 8 L 1.7 4 Z" fill="#536D7A" />
+    </marker>
+  </defs>
+  <rect width="1200" height="590" fill="#FFFFFF" />
+  <rect x="40" y="32" width="8" height="21" fill="#007F73" stroke="none" stroke-width="1" rx="3" />
+  <text x="62" y="49" fill="#007F73" font-size="17" font-weight="700" text-anchor="start">拾物   /   MEASUREMENTS</text>
+  <text x="1158" y="49" fill="#536D7A" font-size="17" font-weight="700" text-anchor="end">02 / 04</text>
+  <text x="40" y="103" fill="#162D38" font-size="34" font-weight="700" text-anchor="start">旧读请求恢复后，还会把旧值写回吗？</text>
+  <text x="40" y="143" fill="#536D7A" font-size="20" font-weight="400" text-anchor="start">每个版本执行两类受控竞态，每类 12 次。统计恢复后，后续请求在节点 A 读到旧值的次数。</text>
+  <rect x="40" y="166" width="1120" height="1" fill="#D5E1E6" stroke="none" stroke-width="1" rx="0" />
+  <g fill="none" />
+  <rect x="42" y="198" width="14" height="14" fill="#A55D09" stroke="none" stroke-width="1" rx="3" />
+  <text x="65" y="212" fill="#162D38" font-size="18" font-weight="400" text-anchor="start">优化前</text>
+  <rect x="220" y="198" width="14" height="14" fill="#007F73" stroke="none" stroke-width="1" rx="3" />
+  <text x="243" y="212" fill="#162D38" font-size="18" font-weight="400" text-anchor="start">优化后</text>
+  <text x="43" y="285" fill="#162D38" font-size="23" font-weight="700" text-anchor="start">数据库旧读</text>
+  <text x="43" y="317" fill="#536D7A" font-size="18" font-weight="400" text-anchor="start">查询返回后暂停回填</text>
+  <rect x="337" y="257" width="655" height="19" fill="#F1F4F6" stroke="none" stroke-width="1" rx="4" />
+  <rect x="337" y="257" width="655.0" height="19" fill="#A55D09" stroke="none" stroke-width="1" rx="4" />
+  <text x="1006" y="274" fill="#A55D09" font-size="20" font-weight="700" text-anchor="start">12 / 12 次</text>
+  <rect x="337" y="299" width="655" height="19" fill="#F1F4F6" stroke="none" stroke-width="1" rx="4" />
+  <line x1="337" y1="298" x2="337" y2="319" stroke="#007F73" stroke-width="3" stroke-dasharray="none" />
+  <text x="1006" y="316" fill="#007F73" font-size="20" font-weight="700" text-anchor="start">0 / 12 次</text>
+  <text x="43" y="421" fill="#162D38" font-size="23" font-weight="700" text-anchor="start">Redis 旧读</text>
+  <text x="43" y="453" fill="#536D7A" font-size="18" font-weight="400" text-anchor="start">二级命中后暂停本地写入</text>
+  <rect x="337" y="393" width="655" height="19" fill="#F1F4F6" stroke="none" stroke-width="1" rx="4" />
+  <rect x="337" y="393" width="655.0" height="19" fill="#A55D09" stroke="none" stroke-width="1" rx="4" />
+  <text x="1006" y="410" fill="#A55D09" font-size="20" font-weight="700" text-anchor="start">12 / 12 次</text>
+  <rect x="337" y="435" width="655" height="19" fill="#F1F4F6" stroke="none" stroke-width="1" rx="4" />
+  <line x1="337" y1="434" x2="337" y2="455" stroke="#007F73" stroke-width="3" stroke-dasharray="none" />
+  <text x="1006" y="452" fill="#007F73" font-size="20" font-weight="700" text-anchor="start">0 / 12 次</text>
+  <rect x="40" y="524" width="1120" height="1" fill="#D5E1E6" stroke="none" stroke-width="1" rx="0" />
+  <text x="40" y="563" fill="#536D7A" font-size="18" font-weight="400" text-anchor="start">本轮两条路径合计 24 次，改后均未观察到旧值回填。已发出的读取仍可能返回旧版本。</text>
+</svg>
