@@ -1,6 +1,6 @@
 ![袁明珠 Mingzhu Yuan · Java 后端与 AI Agent 开发 · 北京航空航天大学 2028 届](assets/profile.png)
 
-我在北京航空航天大学读电子信息硕士，主要做 **Java 交易后端** 和 **AI 导购**。在拾物商城里，我关注两个问题。导购给出的推荐能不能查到依据？下单超时后，怎样确认订单到底有没有建成？
+北航28届电信硕。AI应用/后端/全栈开发
 
 ## [拾物商城](https://github.com/Osir1603644274/ecommerce-shopping-agent)
 
